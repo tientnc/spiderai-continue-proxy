@@ -41,3 +41,29 @@ context:
   - provider: diff
   - provider: terminal
 ```
+
+## Next Steps
+Add specifications for inference hyperparameters, including:
+- background
+- include
+- input
+- instructions
+- max_output_tokens
+- max_tool_calls
+- metadata
+- model
+- parallel_tool_calls
+- previous_response_id
+- prompt
+- prompt_cache_key
+- reasoning
+- store
+- stream
+- stream_options
+- temperature
+- text
+- tools
+- top_logprobs
+- top_p
+- truncation
+- verbosity
